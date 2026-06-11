@@ -1,0 +1,50 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/ubuntu/trees/unet/train.py:64: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler()
+tiles: 72 train / 18 val | patches: 1136 train / 288 val
+/home/ubuntu/trees/unet/train.py:90: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+/home/ubuntu/trees/unet/train.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+ep01 loss1.0310 | val IoU 0.3457 Dice 0.5138 P 0.5448 R 0.4861
+ep02 loss0.7184 | val IoU 0.4753 Dice 0.6444 P 0.5317 R 0.8175
+ep03 loss0.6289 | val IoU 0.4863 Dice 0.6544 P 0.5448 R 0.8191
+ep04 loss0.6344 | val IoU 0.4661 Dice 0.6358 P 0.5043 R 0.8602
+ep05 loss0.5976 | val IoU 0.4679 Dice 0.6376 P 0.5723 R 0.7196
+ep06 loss0.5639 | val IoU 0.4546 Dice 0.6251 P 0.4694 R 0.9351
+ep07 loss0.5231 | val IoU 0.3950 Dice 0.5663 P 0.5946 R 0.5406
+ep08 loss0.5900 | val IoU 0.4640 Dice 0.6339 P 0.5302 R 0.7879
+ep09 loss0.5527 | val IoU 0.4867 Dice 0.6547 P 0.5225 R 0.8764
+ep10 loss0.5284 | val IoU 0.4933 Dice 0.6607 P 0.5476 R 0.8327
+ep11 loss0.5459 | val IoU 0.4916 Dice 0.6592 P 0.5626 R 0.7957
+ep12 loss0.5141 | val IoU 0.4892 Dice 0.6570 P 0.5404 R 0.8378
+ep13 loss0.4950 | val IoU 0.5066 Dice 0.6726 P 0.5720 R 0.8160
+ep14 loss0.5128 | val IoU 0.5032 Dice 0.6695 P 0.5497 R 0.8562
+ep15 loss0.4915 | val IoU 0.5033 Dice 0.6696 P 0.5476 R 0.8616
+ep16 loss0.4869 | val IoU 0.5096 Dice 0.6751 P 0.5478 R 0.8795
+ep17 loss0.4896 | val IoU 0.4707 Dice 0.6401 P 0.5765 R 0.7195
+ep18 loss0.4704 | val IoU 0.5030 Dice 0.6693 P 0.5393 R 0.8821
+ep19 loss0.4892 | val IoU 0.5044 Dice 0.6706 P 0.5812 R 0.7926
+ep20 loss0.4770 | val IoU 0.5103 Dice 0.6758 P 0.5388 R 0.9061
+ep21 loss0.4590 | val IoU 0.5101 Dice 0.6756 P 0.5471 R 0.8830
+ep22 loss0.4792 | val IoU 0.4765 Dice 0.6454 P 0.5585 R 0.7643
+ep23 loss0.4314 | val IoU 0.4298 Dice 0.6012 P 0.5526 R 0.6592
+ep24 loss0.4686 | val IoU 0.5075 Dice 0.6733 P 0.5369 R 0.9025
+ep25 loss0.4339 | val IoU 0.5154 Dice 0.6802 P 0.5625 R 0.8602
+ep26 loss0.4231 | val IoU 0.4535 Dice 0.6240 P 0.5678 R 0.6926
+ep27 loss0.4321 | val IoU 0.5114 Dice 0.6767 P 0.5512 R 0.8762
+ep28 loss0.4293 | val IoU 0.4975 Dice 0.6645 P 0.5758 R 0.7855
+ep29 loss0.4237 | val IoU 0.5064 Dice 0.6723 P 0.5535 R 0.8562
+ep30 loss0.4161 | val IoU 0.5110 Dice 0.6764 P 0.5610 R 0.8514
+ep31 loss0.3960 | val IoU 0.5042 Dice 0.6704 P 0.5673 R 0.8193
+ep32 loss0.4115 | val IoU 0.5009 Dice 0.6675 P 0.5630 R 0.8196
+ep33 loss0.3987 | val IoU 0.5014 Dice 0.6679 P 0.5704 R 0.8056
+ep34 loss0.3984 | val IoU 0.4990 Dice 0.6658 P 0.5638 R 0.8129
+ep35 loss0.3923 | val IoU 0.5087 Dice 0.6743 P 0.5683 R 0.8291
+ep36 loss0.3981 | val IoU 0.5077 Dice 0.6735 P 0.5612 R 0.8420
+ep37 loss0.3925 | val IoU 0.5078 Dice 0.6735 P 0.5633 R 0.8374
+ep38 loss0.3899 | val IoU 0.5016 Dice 0.6681 P 0.5627 R 0.8221
+ep39 loss0.3856 | val IoU 0.5001 Dice 0.6667 P 0.5624 R 0.8186
+ep40 loss0.3880 | val IoU 0.5048 Dice 0.6710 P 0.5598 R 0.8373
+
+BEST val IoU 0.5154 -> /home/ubuntu/trees/unet/out/best.pt

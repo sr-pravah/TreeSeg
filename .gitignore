@@ -1,0 +1,34 @@
+# ---- Large / proprietary data (regenerate or supply locally) ----
+tiles/
+tiles.zip
+weights/
+outputs/
+outputs_tile78.zip
+lightning_logs/
+_inspect/
+__MACOSX/
+annotations/
+anns-clean/
+pipeline/__pycache__/
+
+# ---- UNet generated artifacts ----
+unet/data/
+unet/out/best.pt
+unet/out/*.npy
+# merged shapefile + zip (large, regenerate with infer_all.py)
+unet/out/tree_predictions_all.*
+unet/out/tree_predictions_all/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- Local Claude state (keep skills/) ----
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+.claude/projects/
+
+# Keep: unet/*.py, unet/*.log, unet/README.md,
+#       unet/out/*.json, unet/out/predictions.png,
+#       .claude/skills/**, README.md, CONTEXT.md, pipeline/*.py
